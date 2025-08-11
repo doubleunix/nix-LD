@@ -1,0 +1,61 @@
+{
+  "nodes": {
+    "LD-mkdir-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1754939135,
+        "narHash": "sha256-clep5U5swfPrfpexlZcdvFvVh9SE6++J8NjYZ8L31B8=",
+        "owner": "hello-corporation",
+        "repo": "LD-mkdir",
+        "rev": "4de0a982ae480031171459a2b75d1bddf8030c65",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hello-corporation",
+        "repo": "LD-mkdir",
+        "type": "github"
+      }
+    },
+    "LD-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1754938258,
+        "narHash": "sha256-/a4E/kJVd87PfTTaEwE7r3nUrzGGnEwdZroN2CzLXTk=",
+        "owner": "hello-corporation",
+        "repo": "LD",
+        "rev": "52998e392b2983a9597413159404969870a32fd5",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hello-corporation",
+        "repo": "LD",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1754725699,
+        "narHash": "sha256-iAcj9T/Y+3DBy2J0N+yF9XQQQ8IEb5swLFzs23CdP88=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "85dbfc7aaf52ecb755f87e577ddbe6dbbdbc1054",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "LD-mkdir-src": "LD-mkdir-src",
+        "LD-src": "LD-src",
+        "nixpkgs": "nixpkgs"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
