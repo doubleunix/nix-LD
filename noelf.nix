@@ -22,9 +22,9 @@ stdenv.mkDerivation {
   installPhase = ''
     mkdir -pv $out/bin
 
-    cp -v $src/bin/LD        $out/bin/LD
-    cp -v $src/bin/mkdir.bin $out/bin/mkdir.bin
-    cp -v $src/bin/rmdir.bin $out/bin/rmdir.bin
+    cp -v bin/LD        $out/bin/LD
+    cp -v bin/mkdir.bin $out/bin/mkdir.bin
+    cp -v bin/rmdir.bin $out/bin/rmdir.bin
 
     cat > $out/bin/LD-mkdir << EOF
     #!/usr/bin/env bash
