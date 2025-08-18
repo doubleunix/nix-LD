@@ -15,11 +15,10 @@ stdenv.mkDerivation {
 
   nativeBuildInputs = [ nasm gnumake ];
 
-  buildPhase = ''
-    make
-  '';
-
   installPhase = ''
+
+    make
+
     mkdir -pv $out/bin
 
     cp -v bin/LD        $out/bin/LD
