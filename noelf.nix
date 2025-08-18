@@ -15,8 +15,6 @@ stdenv.mkDerivation {
 
   nativeBuildInputs = [ nasm gnumake ];
 
-  propagatedBuildInputs = [ LD ];
-
   buildPhase = ''
     make
   '';
